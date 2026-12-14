@@ -1,0 +1,9 @@
+pocket-tts
+torch
+numpy
+scipy
+av
+fastapi
+uvicorn
+python-multipart
+huggingface_hub
